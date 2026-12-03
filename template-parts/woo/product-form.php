@@ -127,7 +127,7 @@ elseif (is_product_category()) {
                         <!-- Message -->
                         <section class="col-span-2 md:col-span-1 mt-2.5">
                             <textarea name="message" id="message" rows="3" placeholder="Write Your Message..."
-                                class="hale_input rounded-[20px]! h-[141px]"></textarea>
+                                class="hale_input !rounded-[20px] h-[141px]"></textarea>
                         </section>
 
                         <!-- Agree Checkbox -->

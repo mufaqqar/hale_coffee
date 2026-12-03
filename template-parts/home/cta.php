@@ -7,22 +7,19 @@
             <div>
 
                 <span class="uppercase tracking-[4px] text-secondaryLight font-semibold text-sm">
-                    Premium Coffee Packaging
+                   Packaging That 
                 </span>
 
                 <h2 class="text-5xl font-bold text-white leading-tight mt-4">
-                    100% Custom Packaging
+                   Brings Your  
                     <span class="text-secondaryLight">
-                        Crafted Around
+                        Instant Coffee
                     </span>
-                    Your Brand
+                    Brand to Life
                 </h2>
 
                 <p class="text-[#D8D3CB] leading-8 mt-6">
-                    Build memorable packaging that reflects your coffee brand.
-                    From premium pouches and retail boxes to sustainable
-                    packaging solutions, we help you create packaging that
-                    protects, promotes and sells.
+                   Build memorable instant coffee packaging that reflects your brand. From sachets and stick packs to stand-up zipper pouches, we help you create packaging that protects, promotes, and sells.
                 </p>
 
                 <div class="mt-8 space-y-4">
@@ -36,11 +33,11 @@
                         <div>
 
                             <h4 class="text-white font-semibold">
-                                Premium Materials
-                            </h4>
+                                Freshness That Lasts
+                             </h4>
 
                             <p class="text-[#CFC8BE] text-sm">
-                                Food-safe, durable and eco-conscious packaging.
+                               Multi-layer foil barriers keep coffee clump-free for up to 18-24 months.
                             </p>
 
                         </div>
@@ -56,11 +53,11 @@
                         <div>
 
                             <h4 class="text-white font-semibold">
-                                Stunning Print Quality
-                            </h4>
+                                Packaging That Sells
+                             </h4>
 
                             <p class="text-[#CFC8BE] text-sm">
-                                High-resolution finishes that elevate your brand.
+                                Eye-catching designs that grab attention and build brand trust.
                             </p>
 
                         </div>
@@ -76,11 +73,11 @@
                         <div>
 
                             <h4 class="text-white font-semibold">
-                                Fast UK Delivery
-                            </h4>
+                                Support From Start to Finish
+                             </h4>
 
                             <p class="text-[#CFC8BE] text-sm">
-                                Reliable production and nationwide shipping.
+                                Free design help and sample approval before full production.
                             </p>
 
                         </div>

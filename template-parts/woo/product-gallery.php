@@ -62,11 +62,14 @@ if (empty($images))
 <script>
 jQuery(document).ready(function($) {
 
+    if (!$('.product-slider').length) {
+        return;
+    }
+
     $('.product-slider').slick({
         slidesToShow: 1,
         slidesToScroll: 1,
         arrows: false,
-        loop: true,
         infinite: true,
         speed: 500,
         asNavFor: '.product-thumbs',
@@ -76,12 +79,14 @@ jQuery(document).ready(function($) {
     $('.product-thumbs').slick({
         slidesToShow: 4,
         slidesToScroll: 1,
-        loop: true,
         asNavFor: '.product-slider',
         focusOnSelect: true,
         arrows: false,
+        dots: false,
         infinite: true,
-        variableWidth: true
+        draggable: true,
+        swipe: true,
+        touchMove: true
     });
 
 });

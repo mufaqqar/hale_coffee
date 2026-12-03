@@ -2,23 +2,23 @@
 $steps = [
     [
         "id" => 1,
-        "title" => "Place Your Order",
-        "description" => "Place your order online quickly and easily, share your requirements, receive a fast quote, and start your packaging project confidently."
+        "title" => "Tell Us What You Need",
+        "description" => "Order online and share your details: the pouch, cup or box you want, the size and the print. You'll get a quote quickly, so you can plan your coffee packaging with confidence."
     ],
     [
         "id" => 2,
-        "title" => "Artwork Creation",
-        "description" => "Our expert team creates custom packaging designs, provides mockups for approval, and ensures your branding looks professional and impactful."
+        "title" => "Get Your Design Ready",
+        "description" => "Our team sets up your artwork for the packaging you've chosen. You'll see a mockup before anything is printed, so your logo, colours and coffee details look right."
     ],
     [
         "id" => 3,
-        "title" => "Production",
-        "description" => "Review final details, approve artwork and specifications, confirm pricing, and give production approval before we begin manufacturing your packaging."
+        "title" => "Approve, and We Produce",
+        "description" => "Check the final details, artwork and specifications. Confirm the pricing, then give the go-ahead. Once you approve, we start making your packaging."
     ],
     [
         "id" => 4,
-        "title" => "Fast Doorstep Delivery",
-        "description" => "Your finished packaging is carefully produced, securely packed, and delivered on time across the UK with reliable tracking."
+        "title" => "Delivered to Your Door",
+        "description" => "Your packaging is made with care, packed securely and sent to your door. Delivery is tracked across the UK, so you know where your order is."
     ],
 ];
 ?>
@@ -107,7 +107,8 @@ $steps = [
 
                 <div class="form-group">
 
-                    <textarea name="message" id="message" rows="5" class="hale_input !rounded-[19px] !min-h-[170px] md:pt-2"
+                    <textarea name="message" id="message" rows="5"
+                        class="hale_input !rounded-[19px] !min-h-[170px] md:pt-2"
                         placeholder="Write Your Message"></textarea>
 
                     <span class="error-message"></span>

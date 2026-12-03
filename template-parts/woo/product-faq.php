@@ -1,54 +1,61 @@
 <?php if( have_rows('faqs_sections') ): ?>
-<section class="bg-[#F5F5F5] py-20 mt-28" id="faqs-section">
-    <div class="hale_container gap-6">
-        <!-- FAQs -->
-        <div id="faqs" class="pt-8">
-            <h2 class="h2">
-                Frequently Asked <span class="text-[#47AFC3]">Questions</span>
-            </h2>
-            <div class="mt-10 grid gap-1 grid-cols-2">
-                <?php while( have_rows('faqs_sections') ): the_row(); 
-                    $question = get_sub_field('title');       // your repeater field for question
-                    $answer = get_sub_field('description');   // your repeater field for answer
+<section class="py-20 bg-coff_black relative overflow-hidden">
+
+    <!-- Background Overlay -->
+    <div class="absolute inset-0 opacity-20">
+        <img src="<?php echo get_template_directory_uri(); ?>/assets/images/faq-bg.jpg"
+            class="w-full h-full object-cover object-center" alt="">
+    </div>
+
+    <div class="container mx-auto px-4 relative z-10">
+
+        <div class="max-w-4xl mx-auto">
+
+            <div class="text-center mb-14">
+
+                <h2 class="text-5xl font-bold text-white mb-4">
+                    FAQs
+                </h2>
+
+                <p class="text-white text-lg">
+                    Don't see your question?
+                    <a href="#" class="text-white transition">
+                        Visit our FAQ page
+                    </a>
+                    or
+                    <a href="#" class="text-white transition">
+                        Contact us
+                    </a>.
+                </p>
+
+            </div>
+
+            <?php $index = 0; ?>
+            <?php while ( have_rows('faqs_sections') ) : the_row(); ?>
+                <?php 
+                $question = get_sub_field('title');
+                $answer   = get_sub_field('description');
+                $isActive = $index === 0;
                 ?>
-                    <div>
-                        <div class="faq-item">
-                            <h3 class="faq-title">
-                                <?php echo esc_html($question); ?>
-                                <span class="text-2xl"><i class="fa fa-chevron-down"></i></span>
-                            </h3>
-                            <div class="faq-content max-h-0 overflow-hidden transition-all duration-200">
-                                <p class="">
-                                    <?php echo wp_kses_post($answer); ?>
-                                </p>
-                            </div>
+                <div class="faq-item <?php echo $isActive ? 'active' : ''; ?>">
+                    <button class="faq-title">
+                        <span>
+                            <?php echo esc_html($question); ?>
+                        </span>
+                        <i class="fa-solid fa-chevron-down faq-icon"></i>
+                    </button>
+                    <div class="faq-content <?php echo $isActive ? 'open' : ''; ?>">
+                        <div class="faq-body">
+                            <?php echo esc_html($answer); ?>
                         </div>
                     </div>
-                <?php endwhile; ?>
-            </div>
+                </div>
+                <?php $index++; ?>
+            <?php endwhile; ?>
+
         </div>
     </div>
 </section>
-
-<script>
-    jQuery(document).ready(function ($) {
-        // FAQ toggle
-        $('.faq-title').click(function () {
-            var parent = $(this).closest('.faq-item');
-            var content = parent.find('.faq-content');
-
-            // Close other FAQs
-            $('.faq-item').not(parent).find('.faq-content').removeClass('max-h-[300px]').addClass('max-h-0');
-
-            // Toggle current FAQ
-            if (content.hasClass('max-h-0')) {
-                content.removeClass('max-h-0').addClass('max-h-[300px]');
-            } else {
-                content.removeClass('max-h-[300px]').addClass('max-h-0');
-            }
-        });
-    });
-</script>
 <?php else: ?>
 
 <?php endif; ?>

@@ -66,7 +66,10 @@ jQuery(document).ready(function($) {
         return;
     }
 
-    $('.product-slider').slick({
+    var $slider = $('.product-slider');
+    var $thumbs = $('.product-thumbs');
+
+    $slider.slick({
         slidesToShow: 1,
         slidesToScroll: 1,
         arrows: false,
@@ -76,7 +79,7 @@ jQuery(document).ready(function($) {
         lazyLoad: 'ondemand'
     });
 
-    $('.product-thumbs').slick({
+    $thumbs.slick({
         slidesToShow: 4,
         slidesToScroll: 1,
         asNavFor: '.product-slider',
@@ -87,6 +90,20 @@ jQuery(document).ready(function($) {
         draggable: true,
         swipe: true,
         touchMove: true
+    });
+
+    // Sync 'active' class on thumbnails
+    function setActiveThumb() {
+        var current = $slider.slick('slickCurrentSlide');
+        $thumbs.find('.slick-slide').removeClass('active');
+        $thumbs.find('.slick-slide').eq(current).addClass('active');
+    }
+
+    setActiveThumb();
+
+    $slider.on('beforeChange', function(event, slick, currentSlide, nextSlide) {
+        $thumbs.find('.slick-slide').removeClass('active');
+        $thumbs.find('.slick-slide').eq(nextSlide).addClass('active');
     });
 
 });

@@ -147,6 +147,8 @@
         </div>
     </div>
 </section>
+<?php get_template_part('template-parts/woo/packaging-solutions'); ?>
+<?php get_template_part('template-parts/woo/product-faq'); ?>
 <?php //get_template_part('template-parts/woo/product-videos'); ?>
 
 <?php get_template_part('template-parts/woo/related-products'); ?>

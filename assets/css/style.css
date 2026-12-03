@@ -1490,6 +1490,10 @@ footer .menu li a:hover {
   border-radius: 19px !important;
 }
 
+.\!rounded-\[20px\] {
+  border-radius: 20px !important;
+}
+
 .rounded {
   border-radius: 0.25rem;
 }
@@ -1536,10 +1540,6 @@ footer .menu li a:hover {
 
 .rounded-xl {
   border-radius: 0.75rem;
-}
-
-.\!rounded-\[20px\] {
-  border-radius: 20px !important;
 }
 
 .rounded-t-lg {
@@ -3731,6 +3731,37 @@ footer ul li a span.marker {
   display: none;
 }
 
+/* Scrollable info boxes */
+
+.scrollContent {
+  height: 640px;
+  overflow-y: auto;
+  padding-left: 18px;
+  padding-right: 18px;
+}
+
+/* Scrollbar styling */
+
+.scrollContent::-webkit-scrollbar {
+  width: 8px;
+  height: 2px;
+}
+
+.scrollContent::-webkit-scrollbar-track {
+  background: var(--primary);
+  border-radius: 10px;
+}
+
+.scrollContent::-webkit-scrollbar-thumb {
+  background: var(--RC_Green, var(--secondary));
+  border-radius: 10px;
+}
+
+.scrollContent::-webkit-scrollbar-thumb:hover {
+  background: var(--RC_Green, var(--secondary));
+  /* darker on hover */
+}
+
 .before\:absolute::before {
   content: var(--tw-content);
   position: absolute;
@@ -4008,12 +4039,12 @@ footer ul li a span.marker {
     width: 66.666667%;
   }
 
-  .md\:w-4\/5 {
-    width: 80%;
-  }
-
   .md\:w-3\/5 {
     width: 60%;
+  }
+
+  .md\:w-4\/5 {
+    width: 80%;
   }
 
   .md\:grid-cols-1 {
@@ -4141,11 +4172,6 @@ footer ul li a span.marker {
 
   .md\:text-left {
     text-align: left;
-  }
-
-  .md\:text-2xl {
-    font-size: 1.5rem;
-    line-height: 2rem;
   }
 
   .md\:text-4xl {

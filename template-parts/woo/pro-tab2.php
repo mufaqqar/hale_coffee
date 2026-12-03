@@ -11,6 +11,12 @@
 
       $term = get_term($type_id, 'options_types');
 
+      if (is_wp_error($term) || !$term) {
+          $term_name = '';
+      } else {
+          $term_name = $term->name;
+      }
+
   
    
 
@@ -18,7 +24,7 @@
     ?>
         <div class="md:w-1/5 w-full px-5">
             <h3 class="text-2xl font-bold text-title_Clr">
-                <?php     echo $term->name; ?>
+                <?php echo esc_html($term_name); ?>
             </h3>
         </div>
 
@@ -45,7 +51,7 @@
                         <?php echo esc_html($code); ?>
                     </p>
                     <h3 class="text-lg leading-none font-semibold text-title_Clr">
-                        <h3><?php the_title(); ?></h3>
+                        <?php the_title(); ?>
                     </h3>
                 </div>
             </div>

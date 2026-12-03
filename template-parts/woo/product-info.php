@@ -6,12 +6,9 @@
 
     <?php
     $product_gallery = get_field('product_gallery');
-
-    if (empty($product_gallery)) {
-        return;
-    }
     ?>
 
+    <?php if (!empty($product_gallery)): ?>
     <div class="relative w-full py-8">
         <div class="full_gallery">
             <?php foreach ($product_gallery as $index => $image): ?>
@@ -34,6 +31,7 @@
             class="gallery-next text-white text-2xl leading-[0] h-[60px] w-[60px] rounded-full bg-primary hover:bg-secondary flex items-center justify-center cursor-pointer scale-100 hover:scale-110 transition-all ease-in-out absolute right-5 top-1/2 -translate-y-1/2 z-50"><i
                 class="fa-solid fa-arrow-right-long"></i></button>
     </div>
+    <?php endif; ?>
     <!-- Lightbox -->
     <div id="lightbox" class="fixed inset-0 bg-black/90 hidden items-center justify-center z-[9999]">
         <button id="lightbox-close" class="absolute top-5 right-5 text-white text-3xl">&times;</button>
@@ -129,9 +127,10 @@
     </script>
 
 </section>
+
 <section id="product-tabs" class="mt-10">
     <div id="tabs-header" class="hale_container !px-0 flex border-b border-gray-300 bg-white z-40">
-        <button class="tab-btn" data-tab="tab_details">Details</button>
+        <button class="tab-btn active" data-tab="tab_details">Details</button>
         <button class="tab-btn" data-tab="tab_available_options">Available Options</button>
         <button class="tab-btn" data-tab="tab_order_process">Order Process</button>
     </div>
@@ -140,7 +139,7 @@
         <div class="tab-panels " id="tab_details">
             <?php get_template_part('template-parts/woo/pro-tab1'); ?>
         </div>
-        <div class="tab-panels hidden " id="tab_available_options">
+        <div class="tab-panels hidden" id="tab_available_options">
             <?php get_template_part('template-parts/woo/pro-tab2'); ?>
         </div>
         <div class="tab-panels hidden" id="tab_order_process">
@@ -148,6 +147,6 @@
         </div>
     </div>
 </section>
-<?php get_template_part('template-parts/woo/product-videos'); ?>
+<?php //get_template_part('template-parts/woo/product-videos'); ?>
 
 <?php get_template_part('template-parts/woo/related-products'); ?>

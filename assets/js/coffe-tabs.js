@@ -10,7 +10,7 @@ jQuery(function ($) {
         $(this)
             .addClass('active');
 
-        $('.tab-content')
+        $('.tab-panels')
             .addClass('hidden');
 
         $('#' + tab)
